@@ -1,0 +1,27 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.card {
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.table img {
+    border-radius: 5px;
+    transition: transform 0.2s;
+}
+
+.table img:hover {
+    transform: scale(1.05);
+}
+
+#videoFeed {
+    border: 2px solid #dee2e6;
+    border-radius: 10px;
+}
+
+.badge {
+    font-size: 0.9em;
+}
